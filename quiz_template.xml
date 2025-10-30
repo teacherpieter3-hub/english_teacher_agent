@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <title>{title} – Review Quiz</title>
+  <question>
+    <text>How do you say “Nice to meet you” in English?</text>
+    <answer correct="true">Nice to meet you</answer>
+    <answer correct="false">Hello there</answer>
+    <answer correct="false">Goodbye</answer>
+  </question>
+</quiz>
